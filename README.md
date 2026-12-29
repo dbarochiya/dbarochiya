@@ -40,7 +40,3 @@
 ### Stack
 
 `TypeScript` · `JavaScript` · `Python` · `Node.js` · `React` · `RAG Systems` · `Context Engineering` · `MCP` · `CI/CD` · `GitHub Actions` · `Linux / macOS`
-
----
-
-<sub>Mark: real RK4 Lorenz attractor (<code>σ=10, ρ=28, β=8/3</code>, front <code>x-z</code> plane) · <a href="https://dhruvbarochiya.com/">dhruvbarochiya.com</a></sub>
